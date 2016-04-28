@@ -1,10 +1,8 @@
-Instalacion Herramienta de Diseño Papyrus-Eclipse
-
 NOTA: Es importante tener instalado el JDK de java al menos hasta las version 7.
 
 La manera mas cómoda es instalar primero eclipse y posteriormente realizar la instalación de la extensión de Papyrus, dejo las instrucciones  a continuación:
 
-Instalacion Eclipse
+**Instalacion Eclipse**
 
 Linux:
 
@@ -22,10 +20,10 @@ Una vez descomprimido el archivo nos posicionamos en la nueva carpeta(eclipse-in
 Despues seguimos los pasos del instalador y elegimos el paquete “Eclipse Modeling Tool” .
 
 
-Instalación Papyrus:
+**Instalación Papyrus:**
 
 https://wiki.eclipse.org/Papyrus-RT/User_Guide/Installation
 
-Windows: 
+**Windows: **
 
 Baje el instalador… instale.
