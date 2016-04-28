@@ -4,7 +4,7 @@ La manera mas cómoda es instalar primero eclipse y posteriormente realizar la i
 
 **Instalacion Eclipse**
 
-Linux:
+**Linux:**
 
 -Acceder al siguiente link [Eclipse](https://eclipse.org/download)
 -Elegir el sistema operativo “Linux”
@@ -24,6 +24,6 @@ Despues seguimos los pasos del instalador y elegimos el paquete “Eclipse Model
 
 https://wiki.eclipse.org/Papyrus-RT/User_Guide/Installation
 
-**Windows: **
+**Windows:**
 
 Baje el instalador… instale.
