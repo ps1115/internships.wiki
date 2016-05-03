@@ -22,6 +22,8 @@
 
      SPE-DataBases.sql: para construir la base de datos
 
+     usuarioSPE.sql: crea el usuario de MySQL para usar la aplicacion
+
      basededatos_ejemplo.sql: para agregar datos necesarios para rellenar los formularios
 
 6) Ejecutamos el comando python web2py.py en nuestra consola
