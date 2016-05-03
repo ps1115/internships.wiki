@@ -1,13 +1,17 @@
 1) Descargar Bitnami Wildfly https://bitnami.com/stack/wildfly
+
 2) Descargar MySQL Workbench http://dev.mysql.com/downloads/workbench/
+
 3) Instalar Bitnamy Wildfy. Esto instalara el MySQL Server 5.6 de manera que 
    podemos usarlo con una interfaz grafica.
    
-   3.1) IMPORTANTE: Bitnami pedira una contraseña para mysql usar: root.
+   3.1) IMPORTANTE: Bitnami pedirá una contraseña para mysql usar: root.
         cuando pida la configuracion del numero de puerto, dejar el puerto por
         defecto (3306).
+
    3.2) Colocar en el resto de las configuraciones como contraseña o usuario: root
-   4.3) Finalizar de manera normal la instalacion. Se abrira luego una ventana
+
+   4.3) Finalizar de manera normal la instalación. Se abrirá luego una ventana
         dando la bienvenida. Ir a la pestaña "manage servers". Verificar que el 
         servidor MySQL Server esté en estado "running". Se pueden detener los otros dos
         si se quiere.
